@@ -1,0 +1,15 @@
+{
+  "name": "youtube-ai-manager",
+  "version": "1.0.0",
+  "description": "Manage YouTube videos and generate titles, descriptions and tags with Claude AI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "googleapis": "^140.0.0"
+  }
+}
